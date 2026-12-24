@@ -1,0 +1,8 @@
+{
+  "name": "Sovracord",
+  "tag_name": "custom",
+  "assets": [
+    { "name": "desktop.asar", "browser_download_url": "https://raw.githubusercontent.com/Walid7793/Sovracord/main/dist/desktop.asar", "size": 0 },
+    { "name": "preload.js", "browser_download_url": "https://raw.githubusercontent.com/Walid7793/Sovracord/main/dist/preload.js", "size": 0 }
+  ]
+}
